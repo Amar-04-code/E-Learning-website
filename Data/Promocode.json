@@ -1,0 +1,109 @@
+{
+  "coupons": [
+    {
+      "id": "1",
+      "code": "WELCOME50",
+      "description": "Flat ₹50 off on your first enrollment",
+      "discountType": "flat",
+      "value": 50,
+      "minPurchase": 300,
+      "status": "used",
+      "expiry": "2026-12-31"
+    },
+    {
+      "id": "2",
+      "code": "LEARN100",
+      "description": "Flat ₹100 off on courses above ₹1000",
+      "discountType": "flat",
+      "value": 100,
+      "minPurchase": 1000,
+      "expiry": "2026-12-31",
+      "status": "used"
+    },
+    {
+      "id": "3",
+      "code": "CODE20",
+      "description": "20% off on programming courses",
+      "discountType": "percentage",
+      "value": 20,
+      "maxDiscount": 300,
+      "minPurchase": 800,
+      "expiry": "2026-12-31",
+      "status": "unused"
+    },
+    {
+      "id": "4",
+      "code": "TECH30",
+      "description": "30% off on tech courses",
+      "discountType": "percentage",
+      "value": 30,
+      "maxDiscount": 400,
+      "minPurchase": 1200,
+      "expiry": "2026-12-31",
+      "status": "unused"
+    },
+    {
+      "id": "5",
+      "code": "STUDENT150",
+      "description": "Student special ₹150 discount",
+      "discountType": "flat",
+      "value": 150,
+      "minPurchase": 1500,
+      "expiry": "2026-12-31",
+      "status": "unused"
+    },
+    {
+      "id": "6",
+      "code": "BONUS200",
+      "description": "Flat ₹200 off on purchases above ₹2500",
+      "discountType": "flat",
+      "value": 200,
+      "minPurchase": 2500,
+      "expiry": "2026-12-31",
+      "status": "unused"
+    },
+    {
+      "id": "7",
+      "code": "MASTER25",
+      "description": "25% discount on advanced courses",
+      "discountType": "percentage",
+      "value": 25,
+      "maxDiscount": 500,
+      "minPurchase": 1500,
+      "expiry": "2026-12-31",
+      "status": "unused"
+    },
+    {
+      "id": "8",
+      "code": "NEWUSER75",
+      "description": "₹75 off for new users",
+      "discountType": "flat",
+      "value": 75,
+      "minPurchase": 400,
+      "expiry": "2026-12-31",
+      "status": "unused"
+    },
+    {
+      "id": "9",
+      "code": "SAVE15",
+      "description": "15% off on all courses",
+      "discountType": "percentage",
+      "value": 15,
+      "maxDiscount": 250,
+      "minPurchase": 600,
+      "expiry": "2026-12-31",
+      "status": "unused"
+    },
+    {
+      "id": "10",
+      "code": "FESTIVE300",
+      "description": "Festive offer ₹300 off",
+      "discountType": "flat",
+      "value": 300,
+      "minPurchase": 3000,
+      "expiry": "2026-12-31",
+      "status": "unused"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

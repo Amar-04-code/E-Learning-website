@@ -1,0 +1,13 @@
+{
+  "SignupData": [
+   
+    {
+      "id": "fdc0",
+      "username": "Jawahar_",
+      "emailid": "jawahardurai7373@gmail.com",
+      "password": "1234",
+      "conformPassword": "1234"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

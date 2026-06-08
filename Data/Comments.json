@@ -1,0 +1,16 @@
+{
+  "comments": [
+    {
+      "id": 1,
+      "courseId": 1,
+      "user": "Arun",
+      "text": "Very helpful course!"
+    },
+    {
+      "id": 2,
+      "courseId": 1,
+      "user": "Meena",
+      "text": "Loved the explanation."
+    }
+  ]
+}

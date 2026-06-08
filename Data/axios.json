@@ -1,0 +1,11 @@
+{
+  "Values": [
+    {
+      "name": "",
+      "email": "",
+      "password": "",
+      "id": "ecfa"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}

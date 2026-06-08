@@ -1,0 +1,23 @@
+{
+    "homepage": [
+        {
+            "id":2,
+            "title":"60+ UX Courses",
+            "description":"Explore 60+ expertly designed UX courses across modern design trends.\nBuild real-world skills and accelerate your creative career growth..",
+            "icon":"RiBookShelfLine"
+
+        },
+        {
+            "id":1,
+            "title":"Expert Instructors",
+            "description":"Learn from industry professionals with years of practical experience.\nGet mentorship, guidance, and career-focused insights.",
+            "icon":"RiBookShelfLine"
+        },
+        {
+            "id":3,
+            "title":"Lifetime Access",
+            "description":"Enjoy unlimited access to all courses anytime, anywhere.\nRevisit lessons and stay updated with new content regularly.",
+            "icon":"IoAccessibilitySharp"
+        }
+    ]
+}

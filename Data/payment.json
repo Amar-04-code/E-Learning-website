@@ -1,0 +1,40 @@
+{
+  "totalpayments": [
+    {
+      "id": "c2d8",
+      "Name": "Jawahar_",
+      "courses": [
+        {
+          "id": "1",
+          "category": "Programming",
+          "name": "Python for Beginners",
+          "description": "Learn Python from scratch with this comprehensive course designed for beginners.",
+          "instructor": "John Doe",
+          "duration": "8 weeks",
+          "level": "Beginner",
+          "originalPrice": 1999,
+          "discount": 30,
+          "image": "./Data/python.webp",
+          "video": "https://samplelib.com/lib/preview/mp4/sample-15s.mp4"
+        },
+        {
+          "id": "2",
+          "category": "Web Development",
+          "name": "Web Development with React",
+          "description": "Master React and build dynamic web applications with this in-depth course.",
+          "instructor": "Jane Smith",
+          "duration": "10 weeks",
+          "level": "Intermediate",
+          "originalPrice": 2499,
+          "discount": 25,
+          "image": "./Data/react.webp",
+          "video": "https://samplelib.com/lib/preview/mp4/sample-15s.mp4"
+        }
+      ],
+      "totalAmount": 2946,
+      "paymentDate": "2026-03-13T09:28:03.561Z"
+    }
+   
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
